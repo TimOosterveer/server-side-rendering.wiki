@@ -8,6 +8,6 @@
 
 * :interrobang: [Testen](https://github.com/DikkeTimo/server-side-rendering/wiki/Testen)
 
-[Bebriefing](https://github.com/DikkeTimo/server-side-rendering/wiki/Debriefing)
+* [Bebriefing](https://github.com/DikkeTimo/server-side-rendering/wiki/Debriefing)
 
 
