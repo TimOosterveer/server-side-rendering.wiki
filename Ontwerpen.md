@@ -8,7 +8,7 @@ In mijn eerste schets heb ik de layout aanpast met mijn eigen visie:
 
 > <img width='50%' src='https://user-images.githubusercontent.com/62908209/224683814-02cd756a-42a4-458b-8593-de0b84df24a1.jpeg'>
 
-Het huidige design vindt ik niet duidelijk, alles staat erg op elkaar. Daarom ik heb tijdens het schetsen gebruik gemaakt van alle ruimte die er is in het scherm. 
+Het huidige design vindt ik niet duidelijk, alles staat erg op elkaar. Daarom ik heb tijdens het schetsen gebruik gemaakt van alle ruimte die er is in het scherm. Ik heb alle dingen net even anders 
 
 
 <img width='50%' src=''>
