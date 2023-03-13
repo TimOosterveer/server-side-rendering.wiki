@@ -1,0 +1,16 @@
+Voor het ontwerpen heb ik verschillende schetsen gemaakt, ik heb de huidige layout erbij gepakt en dit gebruikt tijdens het schetsen. Het was de bedoeling dat wij het design veranderen van de website en kijken hoe het anders kan.
+
+Dit was het design hoe het er momenteel uit ziet:
+
+> <img width='50%' src='https://user-images.githubusercontent.com/62908209/224684087-030a6a5f-31e3-49d3-9020-88766fef4879.jpeg'>
+
+In mijn eerste schets heb ik de layout aanpast met mijn eigen visie:
+
+> <img width='50%' src='https://user-images.githubusercontent.com/62908209/224683814-02cd756a-42a4-458b-8593-de0b84df24a1.jpeg'>
+
+Het huidige design vindt ik niet duidelijk, alles staat erg op elkaar. Daarom ik heb tijdens het schetsen gebruik gemaakt van alle ruimte die er is in het scherm. 
+
+
+<img width='50%' src=''>
+
+
