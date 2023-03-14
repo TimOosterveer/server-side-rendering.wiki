@@ -11,6 +11,6 @@ In mijn eerste schets heb ik de layout aanpast met mijn eigen visie:
 Het huidige design vindt ik niet duidelijk, alles staat erg op elkaar. Daarom ik heb tijdens het schetsen gebruik gemaakt van alle ruimte die er is in het scherm. Ik heb alle dingen net even anders 
 
 
-<img width='50%' src=''>
+> <img width='50%' src='https://user-images.githubusercontent.com/62908209/225014429-c0206769-72ce-4a9d-9eeb-85a65bbb425a.jpeg'>
 
 
