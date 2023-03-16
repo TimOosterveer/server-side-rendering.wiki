@@ -33,3 +33,25 @@ Doordat ik alles url's had in mijn project kan makkelijk data ophalen uit de jso
           </tr>
          <% }) %>
 ```
+
+Op de website heb ik ook client-side javascript gebruikt om een dialog te openen voor extra informatie van de speler.
+
+```html
+<dialog id="dialog">
+  <form method="dialog">
+    <% data3.forEach(info => { %>
+      <p id="title"><%= info.title %></p>
+       <p id="answer"><%= info.content %></p>
+    <% }) %>
+  </form>
+</dialog>
+```
+
+```js
+const players = document.getElementById('playerss')
+
+players.addEventListener('click', () => {
+  const dialog = document.getElementById('dialog')
+  dialog.showModal();
+});
+```
