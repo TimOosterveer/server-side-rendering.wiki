@@ -9,5 +9,7 @@ Daarnaast heb ik gekozen voor de volgende backlog-item:
 
 ***
 
+Om te starten kunnen wij gebruik maken van de json files die online op github staan, dit werkt eigenlijk hetzelfde als een api.
+
 Om echt aan de slag te kunnen gaan met data gaat Tom een api maken met fake data, zodat wij dit kunnen gebruiken in ons eigen project. Tom heeft gezegd dat hij dit 7 maart op zou sturen.
 
